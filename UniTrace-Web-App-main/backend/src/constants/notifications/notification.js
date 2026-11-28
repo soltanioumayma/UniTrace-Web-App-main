@@ -6,5 +6,6 @@ export const NOTIFICATION_TYPE = Object.freeze({
   OBJECT_RECOVERED: 'object_recovered',
   CORRESPONDENCE_CLOSED: 'correspondence_closed',
   REPORT_TREATED: 'report_treated',
+  DECLARATION_MODERATED: 'declaration_moderated',
 });
 export const NOTIFICATION_TYPE_VALUES = Object.values(NOTIFICATION_TYPE);

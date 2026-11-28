@@ -50,9 +50,7 @@ describe('createNotificationService', () => {
         },
       });
 
-      await expect(
-        service.notify(USER._id, N.REPORT_TREATED, 'msg'),
-      ).resolves.toBeUndefined();
+      await expect(service.notify(USER._id, N.REPORT_TREATED, 'msg')).resolves.toBeUndefined();
       expect(logger.error).toHaveBeenCalled();
     });
   });
