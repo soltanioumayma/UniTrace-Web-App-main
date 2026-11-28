@@ -1,1 +1,0 @@
-alors maintenat je vais pusher tout sur github de nouveau te doit acceder a nouveau au projet pour me dire que ca va ou pas tout est bon ou pas et partie notif et bonime 4 est termine
